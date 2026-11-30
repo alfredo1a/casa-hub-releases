@@ -1,7 +1,7 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.5.4",
-    "notes":  "Conexão: o app troca sozinho entre a rede de casa e o Tailscale. Em casa funciona mesmo com o Tailscale desligado.",
-    "apk":  "casahub-14.apk",
-    "size":  33805908
+    "versionCode":  15,
+    "versionName":  "1.5.5",
+    "notes":  "Mensagens de erro mais claras: quando o PC não responde ou o servidor tem um problema, o app explica em português simples o que fazer, em vez de códigos como \u0027Erro 502\u0027.",
+    "apk":  "casahub-15.apk",
+    "size":  33806820
 }
