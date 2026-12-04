@@ -1,7 +1,7 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.5.6",
-    "notes":  "Novo: sem conexão com o PC, a assistente descobre o motivo e mostra como resolver (Tailscale, Wi-Fi), acha o PC se o endereço mudou e aceita print. Correção: o teclado não cobre mais o campo de digitação da assistente.",
-    "apk":  "casahub-16.apk",
-    "size":  33831216
+    "versionCode":  17,
+    "versionName":  "1.5.7",
+    "notes":  "Novo: \"Limite de consumo\" do ar-condicionado (Normal = 100%, ou 90% a 50%), separado do modo Eco. A Lia também ajusta.",
+    "apk":  "casahub-17.apk",
+    "size":  33832128
 }
