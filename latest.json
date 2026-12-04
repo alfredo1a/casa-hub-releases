@@ -1,7 +1,7 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.5.5",
-    "notes":  "Mensagens de erro mais claras: quando o PC não responde ou o servidor tem um problema, o app explica em português simples o que fazer, em vez de códigos como \u0027Erro 502\u0027.",
-    "apk":  "casahub-15.apk",
-    "size":  33806820
+    "versionCode":  16,
+    "versionName":  "1.5.6",
+    "notes":  "Novo: sem conexão com o PC, a assistente descobre o motivo e mostra como resolver (Tailscale, Wi-Fi), acha o PC se o endereço mudou e aceita print. Correção: o teclado não cobre mais o campo de digitação da assistente.",
+    "apk":  "casahub-16.apk",
+    "size":  33831216
 }
