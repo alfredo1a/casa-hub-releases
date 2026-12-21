@@ -1,7 +1,7 @@
 {
-    "versionCode":  17,
-    "versionName":  "1.5.7",
-    "notes":  "Novo: \"Limite de consumo\" do ar-condicionado (Normal = 100%, ou 90% a 50%), separado do modo Eco. A Lia também ajusta.",
-    "apk":  "casahub-17.apk",
-    "size":  33832128
+    "versionCode":  18,
+    "versionName":  "1.5.8",
+    "notes":  "Correção: se o IP do PC mudar, o app procura o PC sozinho na rede de casa. Novo: aviso quando a Smart Life (Tuya) para de responder ao Casa Hub.",
+    "apk":  "casahub-18.apk",
+    "size":  33833348
 }
