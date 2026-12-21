@@ -1,7 +1,7 @@
 {
-    "versionCode":  18,
-    "versionName":  "1.5.8",
-    "notes":  "Correção: se o IP do PC mudar, o app procura o PC sozinho na rede de casa. Novo: aviso quando a Smart Life (Tuya) para de responder ao Casa Hub.",
-    "apk":  "casahub-18.apk",
-    "size":  33833348
+    "versionCode":  19,
+    "versionName":  "1.5.9",
+    "notes":  "Novo: remover aparelho do app (e restaurar em Aparelhos \u003e Removidos). Novo: toque nos gráficos para ver valores, hora e % do total.",
+    "apk":  "casahub-19.apk",
+    "size":  33838696
 }
