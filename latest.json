@@ -1,7 +1,7 @@
 {
-    "versionCode":  20,
-    "versionName":  "1.6.0",
-    "notes":  "Novo: o Eco e os horários do ar agora funcionam mesmo com o PC desligado (a aba Automações mostra quais). Novo: botão do ar na barra de cima do Android (Ajustes \u003e Adicionar o botão do ar). Novo: escolha a distância e a temperatura para o ar ligar antes de você chegar, com aviso se o PC não for encontrado. Novo: a bandeira da conta de luz se atualiza sozinha pela ANEEL. Correção: o gasto do ar estava inflado por uma calibração errada, e o app agora recusa valores impossíveis.",
-    "apk":  "casahub-20.apk",
-    "size":  33852432
+    "versionCode":  21,
+    "versionName":  "1.6.1",
+    "notes":  "Correção: se o PC não responder ao salvar, ligar ou apagar uma automação, remover uma câmera ou cancelar o modo sono, o app agora avisa em vez de parecer que deu certo. Correção: valores digitados com vírgula (potência e consumo da conta) voltaram a valer. Correção: a barra do filtro do ar mostra o uso certo.",
+    "apk":  "casahub-21.apk",
+    "size":  33853404
 }
